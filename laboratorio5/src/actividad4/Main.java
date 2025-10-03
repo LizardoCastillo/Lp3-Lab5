@@ -1,0 +1,8 @@
+package actividad4;
+
+public class Main {
+    public static void main(String[] args) {
+        PruebaPilas prueba = new PruebaPilas();
+        prueba.probar();
+    }
+}
